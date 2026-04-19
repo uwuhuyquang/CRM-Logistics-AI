@@ -1,0 +1,7 @@
+0 Oreo Nguyên vẹn
+1 Oreo Móp méo nhẹ
+2 Oreo Rách / Hư hỏng
+3 Vật thể lạ / Unknown
+4 Trứng Kinder Nguyên vẹn
+5 Trứng Kinder Móp méo
+6 Trứng Kinder Nứt vỡ / Hở seal
